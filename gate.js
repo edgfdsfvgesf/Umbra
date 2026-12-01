@@ -2,6 +2,8 @@
 // in this tab, decrypts, and mounts the desktop. The password never leaves the page.
 (() => {
   'use strict';
+  // Refuse to run inside someone else's frame.
+  if (window.top !== window.self) { document.documentElement.replaceChildren(); return; }
   const WORKER = (window.NOX_CONFIG && window.NOX_CONFIG.worker || '').replace(/\/$/, '');
   const $ = (id) => document.getElementById(id);
   const enc = new TextEncoder();

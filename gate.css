@@ -28,7 +28,6 @@ body { font: 15px/1.45 'Ubuntu Sans', system-ui, -apple-system, 'Segoe UI', sans
 .g-msg { min-height: 20px; margin: 0; text-align: center; font-size: 13.5px; color: #ff8a8e; }
 .g-msg.info { color: rgba(255,255,255,.64); }
 .g-spin { width: 16px; height: 16px; border-radius: 50%; border: 2px solid rgba(255,255,255,.35); border-top-color: #fff; animation: g-spin .8s linear infinite; }
-.g-foot { margin: 0; text-align: center; font-size: 12px; color: rgba(255,255,255,.5); }
 .g-card :focus-visible { outline: 2px solid #1c71d8; outline-offset: 2px; }
 .g-pw .g-input:focus-visible { outline-offset: -2px; }
 .g-retry { height: 40px; border: 0; border-radius: 10px; background: rgba(255,255,255,.1); color: inherit; font: inherit; font-weight: 600; cursor: pointer; }
